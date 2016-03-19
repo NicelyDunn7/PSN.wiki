@@ -1,6 +1,7 @@
-# Home page of the CS 4320 Group 9 Wiki
+# Home Page of the CS 4320 Group 9 Wiki
 ## Project: Professional Social Networking System
 ### Summary:
+
 
 ### Table of Contents:
 
