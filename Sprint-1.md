@@ -1,0 +1,55 @@
+# Sprint 1
+## Meeting 1 Details
+- Location: Engineering Building West, Room 142
+- Date: 3/13/2016
+- Time: 12:00 PM to 2:30 PM
+
+### Attendees
+- Daniel Dunn
+- Matt Regan
+- Congyu Guo
+- Darius Washington
+- Weihan Wang
+
+## Meeting 2 Details
+- Location: Google Hangout
+- Date: 3/15/2016
+- Time: 2:00 PM to 3:15 PM
+
+### Attendees
+- Daniel Dunn
+- Darius Washington
+- Justin Nunn
+- Matt Regan
+- Weihan Wang
+
+## Sprint 1 Milestone Targets
+### Create DDL Code
+- Author: Weihan Wang
+- Reviewer: Congyu Guo
+- [Database.sql - mysqldump](https://github.com/dpdunn10/MizSENG/blob/master/Database.sql)
+
+### Create ERD
+- Author: Congyu Guo
+- Reviewer: Weihan Wang
+- Link to ERD on Google Drive
+
+### Create Interface Screens Design
+- Author: Darius Washington
+- Reviewer: Daniel Dunn
+- Link to Screens on Google Drive
+
+### Create Testing Cases
+- Author: Justin Nunn
+- Reviewer: Matt Regan
+- Link to ?
+
+### Document Testing Cases
+- Author: Matt Regan
+- Reviewer: Justin Nunn
+- Link to Testing Cases Wiki
+
+### Create GitHub Repository and Add Members
+- Author: Daniel Dunn
+- Reviewer: Darius Washington
+- [Group Repository Home](https://github.com/dpdunn10/MizSENG)
