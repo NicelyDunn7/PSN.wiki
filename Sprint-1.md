@@ -32,7 +32,7 @@
 ### Create ERD
 - Author: Congyu Guo
 - Reviewer: Weihan Wang
-- Link to ERD on Google Drive
+- [Entity Relationship Diagram](https://drive.google.com/file/d/0By2TCL5OoSI0N2dnYmoxRHh2aGM/view?usp=sharing)
 
 ### Create Interface Screens Design
 - Author: Darius Washington
