@@ -39,10 +39,9 @@
 - Reviewer: Daniel Dunn
 - Link to Screens on Google Drive
 
-### Create Testing Cases
+### Develop Testing Cases
 - Author: Justin Nunn
 - Reviewer: Matt Regan
-- Link to ?
 
 ### Document Testing Cases
 - Author: Matt Regan
