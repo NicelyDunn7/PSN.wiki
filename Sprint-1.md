@@ -49,7 +49,7 @@
 - Reviewer: Justin Nunn
 - Link to Testing Cases Wiki
 
-### Create GitHub Repository and Add Members
+### Create GitHub Repository and Wikis
 - Author: Daniel Dunn
 - Reviewer: Darius Washington
 - [Group Repository Home](https://github.com/dpdunn10/MizSENG)
