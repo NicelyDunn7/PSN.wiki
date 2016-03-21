@@ -37,13 +37,13 @@
 ### Create Interface Screens Design
 - Author: Darius Washington
 - Reviewer: Daniel Dunn
-- Link to Screens on Google Drive
+- [Screens](https://drive.google.com/folderview?id=0B7FIS-RlDuKhOVQ4X19nNWVhbE0&usp=sharing)
 
-### Develop Testing Cases
+### Develop Testing Scenarios
 - Author: Justin Nunn
 - Reviewer: Matt Regan
 
-### Document Testing Cases
+### Document Testing Scenarios
 - Author: Matt Regan
 - Reviewer: Justin Nunn
 - Link to Testing Cases Wiki
