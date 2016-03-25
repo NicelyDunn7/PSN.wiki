@@ -46,7 +46,7 @@
 ### Document Testing Scenarios
 - Author: Matt Regan
 - Reviewer: Justin Nunn
-- Link to Testing Cases Wiki
+- [Link](https://github.com/dpdunn10/MizSENG/wiki/Testing-and-Documentation)
 
 ### Create GitHub Repository and Wikis
 - Author: Daniel Dunn
