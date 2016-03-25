@@ -16,11 +16,12 @@
     * If there are multiple modules with errors, correct them one by one until the problem as a whole has been fixed
 
 ## 3.)  Regression Testing:
-Regression testing is testing that verifies that software that was previously developed still works properly after it was changed or interfaced with other software.
-Plan: 
-If software that we are currently using is updated or modified, make sure that our programs and functions are still working properly.
-If a function is changed or updated, make sure that it did not affect relations with other functions
-I.e.)  If the registration page is updated, make sure it still stores correctly in the database, and also be able to still log in after registering.
+* Regression testing is testing that verifies that software that was previously developed still works properly after it was changed or interfaced with other software.
+* Plan: 
+    * If software that we are currently using is updated or modified, make sure that our programs and functions are still working properly.
+    * If a function is changed or updated, make sure that it did not affect relations with other functions
+I.e.)  
+          * If the registration page is updated, make sure it still stores correctly in the database, and also be able to still log in after registering.
 
 ## 4.) Integration Testing:
 Our team will perform integration testing by continuously checking the flow of the website as we add and update to it.
