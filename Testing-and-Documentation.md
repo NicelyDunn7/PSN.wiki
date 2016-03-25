@@ -41,3 +41,8 @@ I.e.)
         * Integration testing
     * Validation:  Are we building the right product?
         * User acceptance test
+
+Other Wikis: 
+[Home](https://github.com/dpdunn10/MizSENG/wiki)
+[Sprint 1](https://github.com/dpdunn10/MizSENG/wiki/Sprint-1)
+             
