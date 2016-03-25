@@ -24,20 +24,20 @@ I.e.)
           * If the registration page is updated, make sure it still stores correctly in the database, and also be able to still log in after registering.
 
 ## 4.) Integration Testing:
-Our team will perform integration testing by continuously checking the flow of the website as we add and update to it.
-Ex. Once the news feed is accomplished, test to be able to smoothly navigate from the news feed page to a profile or vice versa.
-What needs to be integrated?
-The registration and the login pages
-The homepage, profile, news feed
-When?
-When everything is functioning in terms of an operational standpoint
+* Our team will perform integration testing by continuously checking the flow of the website as we add and update to it.
+    * Ex. Once the news feed is accomplished, test to be able to smoothly navigate from the news feed page to a profile or vice versa.
+* What needs to be integrated?
+    * The registration and the login pages
+    * The homepage, profile, news feed
+* When?
+    * When everything is functioning in terms of an operational standpoint
 
 
 ## 5.)  Tests for verification and validation:
-The process of checking that a software system meets specifications and that it fulfills its intended purpose.
-Verification: Are we building the product right?
-User testing
-Regression testing
-Integration testing
-Validation:  Are we building the right product?
-User acceptance test
+* The process of checking that a software system meets specifications and that it fulfills its intended purpose.
+    * Verification: Are we building the product right?
+        * User testing
+        * Regression testing
+        * Integration testing
+    * Validation:  Are we building the right product?
+        * User acceptance test
