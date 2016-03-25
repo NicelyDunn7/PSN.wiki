@@ -43,6 +43,6 @@ I.e.)
         * User acceptance test
 
 Other Wikis: 
-[Home](https://github.com/dpdunn10/MizSENG/wiki)
-[Sprint 1](https://github.com/dpdunn10/MizSENG/wiki/Sprint-1)
+* [Home](https://github.com/dpdunn10/MizSENG/wiki)
+* [Sprint 1](https://github.com/dpdunn10/MizSENG/wiki/Sprint-1)
              
