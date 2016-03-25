@@ -1,13 +1,13 @@
-1.) User Acceptance Testing Scenarios:
+1.) ##User Acceptance Testing Scenarios:
 * Allow users to create a profile, add details, and connect with others in a “beta” testing scenario
-*     Once user creates a profile, they should be able to log in with their credentials, and if successful, be sent to their profiles home page.
-Is the user allowed to edit and update their profile?
-The “news feed” should be unique, and properly functioning (Be able to like, comment, etc...).  Does the news feed refresh after a “post” is made?
-Ask the user to navigate the interface, and observe how simple and efficient it is
+* Once user creates a profile, they should be able to log in with their credentials, and if successful, be sent to their profiles home page.
+*Is the user allowed to edit and update their profile?
+*The “news feed” should be unique, and properly functioning (Be able to like, comment, etc...).  Does the news feed refresh after a “post” is made?
+*Ask the user to navigate the interface, and observe how simple and efficient it is
 Is the login page an annoyance?
 If login information is entered incorrectly, does it alert the user concisely?
 
-2.)  Unit Test Scenarios:
+2.)  ##Unit Test Scenarios:
 Test for data restrictions in certain scenarios
 Ex. Email must be formatted correctly or else an error is thrown
 Enter in data to the database and then call it to check if the data is stored properly
@@ -15,14 +15,14 @@ We will test that each module is executing its task properly.
 If an error occurs in the compilation of the code, trace it back to its source module
 If there are multiple modules with errors, correct them one by one until the problem as a whole has been fixed
 
-3.)  Regression Testing:
+3.)  ##Regression Testing:
 Regression testing is testing that verifies that software that was previously developed still works properly after it was changed or interfaced with other software.
 Plan: 
 If software that we are currently using is updated or modified, make sure that our programs and functions are still working properly.
 If a function is changed or updated, make sure that it did not affect relations with other functions
 I.e.)  If the registration page is updated, make sure it still stores correctly in the database, and also be able to still log in after registering.
 
-4.) Integration Testing:
+4.) ##Integration Testing:
 Our team will perform integration testing by continuously checking the flow of the website as we add and update to it.
 Ex. Once the news feed is accomplished, test to be able to smoothly navigate from the news feed page to a profile or vice versa.
 What needs to be integrated?
@@ -32,7 +32,7 @@ When?
 When everything is functioning in terms of an operational standpoint
 
 
-5.)  Tests for verification and validation:
+5.)  ##Tests for verification and validation:
 The process of checking that a software system meets specifications and that it fulfills its intended purpose.
 Verification: Are we building the product right?
 User testing
