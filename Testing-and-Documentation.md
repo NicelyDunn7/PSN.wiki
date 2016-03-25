@@ -1,19 +1,19 @@
 ## 1.) User Acceptance Testing Scenarios:
 * Allow users to create a profile, add details, and connect with others in a “beta” testing scenario
-    + Once user creates a profile, they should be able to log in with their credentials, and if successful, be sent to their profiles home page.
+    * Once user creates a profile, they should be able to log in with their credentials, and if successful, be sent to their profiles home page.
     * Is the user allowed to edit and update their profile?
     * The “news feed” should be unique, and properly functioning (Be able to like, comment, etc...).  Does the news feed refresh after a “post” is made?
-    * Ask the user to navigate the interface, and observe how simple and efficient it is
+* Ask the user to navigate the interface, and observe how simple and efficient it is
     * Is the login page an annoyance?
     * If login information is entered incorrectly, does it alert the user concisely?
 
 ## 2.)  Unit Test Scenarios:
-Test for data restrictions in certain scenarios
-Ex. Email must be formatted correctly or else an error is thrown
-Enter in data to the database and then call it to check if the data is stored properly
-We will test that each module is executing its task properly.
-If an error occurs in the compilation of the code, trace it back to its source module
-If there are multiple modules with errors, correct them one by one until the problem as a whole has been fixed
+* Test for data restrictions in certain scenarios
+    * Ex. Email must be formatted correctly or else an error is thrown
+* Enter in data to the database and then call it to check if the data is stored properly
+* We will test that each module is executing its task properly.
+* If an error occurs in the compilation of the code, trace it back to its source module
+    * If there are multiple modules with errors, correct them one by one until the problem as a whole has been fixed
 
 ## 3.)  Regression Testing:
 Regression testing is testing that verifies that software that was previously developed still works properly after it was changed or interfaced with other software.
