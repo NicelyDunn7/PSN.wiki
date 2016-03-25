@@ -27,7 +27,7 @@
 ### Create DDL Code
 - Author: Weihan Wang
 - Reviewer: Congyu Guo
-- [Database.sql - mysqldump](https://github.com/dpdunn10/MizSENG/blob/master/Database.sql)
+- [Database.sql - mysqldump](https://github.com/dpdunn10/MizSENG/blob/master/db_dump.sql)
 
 ### Create ERD
 - Author: Congyu Guo
@@ -42,6 +42,7 @@
 ### Develop Testing Scenarios
 - Author: Justin Nunn
 - Reviewer: Matt Regan
+- [Testing Documentation](https://github.com/dpdunn10/MizSENG/wiki/Testing-and-Documentation)
 
 ### Document Testing Scenarios
 - Author: Matt Regan
