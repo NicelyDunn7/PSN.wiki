@@ -1,6 +1,6 @@
 ## 1.) User Acceptance Testing Scenarios:
 * Allow users to create a profile, add details, and connect with others in a “beta” testing scenario
-** Once user creates a profile, they should be able to log in with their credentials, and if successful, be sent to their profiles home page.
+     + Once user creates a profile, they should be able to log in with their credentials, and if successful, be sent to their profiles home page.
 *Is the user allowed to edit and update their profile?
 *The “news feed” should be unique, and properly functioning (Be able to like, comment, etc...).  Does the news feed refresh after a “post” is made?
 *Ask the user to navigate the interface, and observe how simple and efficient it is
