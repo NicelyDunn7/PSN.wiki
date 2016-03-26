@@ -27,7 +27,8 @@
 ### Create DDL Code
 - Author: Weihan Wang
 - Reviewer: Congyu Guo
-- [Database.sql - mysqldump](https://github.com/dpdunn10/MizSENG/blob/master/db_dump.sql)
+- [Initial Database Construction](https://github.com/dpdunn10/MizSENG/blob/master/db_dump.sql)
+- [Populating of Database](https://github.com/dpdunn10/MizSENG/blob/master/dataseed_dump.sql)
 
 ### Create ERD
 - Author: Congyu Guo
