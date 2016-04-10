@@ -22,14 +22,16 @@
 - Author: Darius Washington
 - Author: Justin Nunn
 - Reviewer: Daniel Dunn
-- [Implemented Views]()
+- [Implemented Views](http://mizseng.centralus.cloudapp.azure.com/)
 
 ### Creation of Functional Authentication & Registration Pages
 - Author: Daniel Dunn
 - Reviewer: Darius Washington
-- [Credential Authentication]()
+- [Credential Authentication](http://mizseng.centralus.cloudapp.azure.com/)
+- [User Registration](http://mizseng.centralus.cloudapp.azure.com/register.php)
+- [Business Registration](http://mizseng.centralus.cloudapp.azure.com/register-bus.php)
 
 ### Implementation of Documented Testing Methods
 - Author: Matt Regan
 - Reviewer: Justin Nunn
-- [Testing Cases]()
+- [Testing Cases](https://github.com/dpdunn10/MizSENG/wiki/Testing-and-Documentation)
