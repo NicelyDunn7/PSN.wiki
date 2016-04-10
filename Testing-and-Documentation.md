@@ -45,4 +45,5 @@ I.e.)
 Other Wikis: 
 * [Home](https://github.com/dpdunn10/MizSENG/wiki)
 * [Sprint 1](https://github.com/dpdunn10/MizSENG/wiki/Sprint-1)
+* [Sprint 2](https://github.com/dpdunn10/MizSENG/wiki/Sprint-2)
              
