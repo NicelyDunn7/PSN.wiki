@@ -22,7 +22,7 @@
 - Author: Darius Washington
 - Author: Justin Nunn
 - Reviewer: Daniel Dunn
-- [Implemented Views](http://mizseng.centralus.cloudapp.azure.com/)
+- [Website Home](http://mizseng.centralus.cloudapp.azure.com/)
 
 ### Creation of Functional Authentication & Registration Pages
 - Author: Daniel Dunn
