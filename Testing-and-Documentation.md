@@ -30,6 +30,7 @@ I.e.)
     * Ex. Registering multiple users and businesses, and then attempt to have them interact with one another
 * What needs to be integrated?
     * The registration and the login pages
+    * The different interactions when logging in as a user vs a business
     * User and business interaction
     * The homepage, profile, news feed
 * When?
