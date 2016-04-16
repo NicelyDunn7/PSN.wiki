@@ -1,0 +1,33 @@
+# Sprint 3
+## Meeting 1 Details
+- Location: Google Hangout
+- Date: 4/13/2016
+- Time: 4:00 PM to 4:45 PM
+
+### Attendees
+- Daniel Dunn
+- Matt Regan
+- Justin Nunn
+
+## Sprint 3 Milestone Targets
+### Work On Back-End Functionality of Application
+- Author: Weihan Wang
+- Author: Justin Nunn
+- Author: Congyu Guo
+- Reviewer: Matt Regan
+- [Back-End Code]()
+
+### Create Testing Scenarios for Edge Cases
+- Author: Matt Regan
+- Reviewer: Justin Nunn
+- [Testing Scenarios]()
+
+### Plan And Describe Data Visualization
+- Author: Daniel Dunn
+- Reviewer: Darius Washington
+- [Data Visualization]()
+
+### Complete UI Mock-Ups For Application
+- Author: Darius Washington
+- Reviewer: Daniel Dunn
+- [UI Mock-Ups]()
