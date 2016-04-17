@@ -27,8 +27,8 @@
 ### Create DDL Code
 - Author: Weihan Wang
 - Reviewer: Congyu Guo
-- [Initial Database Construction](https://github.com/dpdunn10/MizSENG/blob/master/db_dump.sql)
-- [Populating of Database](https://github.com/dpdunn10/MizSENG/blob/master/dataseed_dump.sql)
+- [Initial Database Construction](https://github.com/dpdunn10/PSN/blob/master/db_dump.sql)
+- [Populating of Database](https://github.com/dpdunn10/PSN/blob/master/dataseed_dump.sql)
 
 ### Create ERD
 - Author: Congyu Guo
@@ -43,14 +43,14 @@
 ### Develop Testing Scenarios
 - Author: Justin Nunn
 - Reviewer: Matt Regan
-- [Testing Documentation](https://github.com/dpdunn10/MizSENG/wiki/Testing-and-Documentation)
+- [Testing Documentation](https://github.com/dpdunn10/PSN/wiki/Testing-and-Documentation)
 
 ### Document Testing Scenarios
 - Author: Matt Regan
 - Reviewer: Justin Nunn
-- [Testing Documentation](https://github.com/dpdunn10/MizSENG/wiki/Testing-and-Documentation)
+- [Testing Documentation](https://github.com/dpdunn10/PSN/wiki/Testing-and-Documentation)
 
 ### Create GitHub Repository and Wikis
 - Author: Daniel Dunn
 - Reviewer: Darius Washington
-- [Group Repository Home](https://github.com/dpdunn10/MizSENG)
+- [Group Repository Home](https://github.com/dpdunn10/PSN)
