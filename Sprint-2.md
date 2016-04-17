@@ -16,7 +16,7 @@
 - Author: Weihan Wang
 - Author: Congyu Guo
 - Reviewer: Matt Regan
-- [Data Modeling Language Code](https://github.com/dpdunn10/MizSENG/tree/master/DML)
+- [Data Modeling Language Code](https://github.com/dpdunn10/PSN/tree/master/DML)
 
 ### Implement All Views Designed In Sprint 1
 - Author: Darius Washington
@@ -34,4 +34,4 @@
 ### Implementation of Documented Testing Methods
 - Author: Matt Regan
 - Reviewer: Justin Nunn
-- [Testing Cases](https://github.com/dpdunn10/MizSENG/wiki/Testing-and-Documentation)
+- [Testing Cases](https://github.com/dpdunn10/PSN/wiki/Testing-and-Documentation)
