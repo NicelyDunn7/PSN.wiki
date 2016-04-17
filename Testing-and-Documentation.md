@@ -49,13 +49,13 @@ I.e.)
 ## 6.) Edge Cases
 * Edge cases are cases that test the extremes of the software.
     * Example 1:
-        * Entering in only one single letter for each field when registering, and check to see if the system accepts it (Hint: It should not)
+        * Entering in only a single letter for each field when registering, and check to see if the system accepts it (Hint: It should not).
     * Example 2:
-        * Enter an age that is not possible e.g. 1000
+        * Enter an age that is not possible e.g. 1000.
     * Example 3:
-        * Attempting to sign in with a blank password or a blank username (not both)
+        * Attempting to sign in with a blank password or a blank username, not both.
     * Example 4: 
-        * Entering in a job start date that is invalid or impossible
+        * Entering in a job start date that is invalid or impossible.
 
 Other Wikis: 
 * [Home](https://github.com/dpdunn10/MizSENG/wiki)
