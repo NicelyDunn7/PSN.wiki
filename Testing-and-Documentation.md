@@ -46,6 +46,15 @@ I.e.)
     * Validation:  Are we building the right product?
         * User acceptance test
 
+## 6.) Edge Cases
+* Edge cases are cases that test the extremes of the software.
+    * Example 1:
+        * Entering in only one single letter for each field when registering, and check to see if the system accepts it (Hint: It should not)
+    * Example 2:
+        * Register a very large number of users to the system in a short amount of time
+    * Example 3:
+        * Develop a load test where many users are logged in at the same time, and check is that affects performance
+
 Other Wikis: 
 * [Home](https://github.com/dpdunn10/MizSENG/wiki)
 * [Sprint 1](https://github.com/dpdunn10/MizSENG/wiki/Sprint-1)
