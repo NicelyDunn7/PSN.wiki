@@ -15,7 +15,6 @@
 - Author: Justin Nunn
 - Author: Congyu Guo
 - Reviewer: Matt Regan
-- [Back-End Code]()
 
 ### Create Testing Scenarios for Edge Cases
 - Author: Matt Regan
@@ -25,7 +24,7 @@
 ### Plan And Describe Data Visualization
 - Author: Daniel Dunn
 - Reviewer: Darius Washington
-- [Data Visualization]()
+- [Data Visualization](https://github.com/dpdunn10/PSN/wiki/Data-Visualization)
 
 ### Complete UI Mock-Ups For Application
 - Author: Darius Washington
