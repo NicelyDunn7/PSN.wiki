@@ -1,4 +1,4 @@
-## 1.) User Acceptance Testing Scenarios:
+## 1). User Acceptance Testing Scenarios:
 * Allow users to create a profile, add details, and connect with others in a “beta” testing scenario
     * Once user creates a profile, they should be able to log in with their credentials, and if successful, be sent to their profiles home page.
     * Is the user allowed to edit and update their profile?
@@ -7,7 +7,7 @@
     * Is the login page an annoyance?
     * If login information is entered incorrectly, does it alert the user concisely?
 
-## 2.)  Unit Test Scenarios:
+## 2).  Unit Test Scenarios:
 * Test for data restrictions in certain scenarios
     * Ex. Email must be formatted correctly or else an error is thrown
 * Enter in data to the database and then call it to check if the data is stored properly
@@ -15,7 +15,7 @@
 * If an error occurs in the compilation of the code, trace it back to its source module
     * If there are multiple modules with errors, correct them one by one until the problem as a whole has been fixed
 
-## 3.)  Regression Testing:
+## 3).  Regression Testing:
 * Regression testing is testing that verifies that software that was previously developed still works properly after it was changed or interfaced with other software.
 * Plan: 
     * If software that we are currently using is updated or modified, make sure that our programs and functions are still working properly.
@@ -23,7 +23,7 @@
 I.e.)  
           * If the registration page is updated, make sure it still stores correctly in the database, and also be able to still log in after registering.
 
-## 4.) Integration Testing:
+## 4). Integration Testing:
 * Integration Testing is the process of combining and testing program units in multiple ways
 * Our team will perform integration testing by continuously checking the flow of the website as we add and update to it.
     * Ex. Once the news feed is accomplished, test to be able to smoothly navigate from the news feed page to a profile or vice versa.
@@ -37,7 +37,7 @@ I.e.)
     * When everything is functioning in terms of an operational standpoint
     * After the there is full functionality in terms of database to website integration
 
-## 5.)  Tests for verification and validation:
+## 5).  Tests for verification and validation:
 * The process of checking that a software system meets specifications and that it fulfills its intended purpose.
     * Verification: Are we building the product right?
         * User testing
@@ -46,7 +46,7 @@ I.e.)
     * Validation:  Are we building the right product?
         * User acceptance test
 
-## 6.) Edge Cases
+## 6). Edge Cases
 * Edge cases are cases that test the extremes of the software.
     * Example 1:
         * Entering in only a single letter for each field when registering, and check to see if the system accepts it (Hint: It should not).
@@ -57,7 +57,7 @@ I.e.)
     * Example 4: 
         * Entering in a job start date that is invalid or impossible.
 
-## 7.) Testing Results
+## 7). Testing Results
 * Comments from Testers:
     * When searching for a name, the search bar goes blank after hitting enter. I no longer can read what name I'm on.
     * Data Visualization was displaying no data (due to registering as a student), but percentages still appeared and looked clustered.
