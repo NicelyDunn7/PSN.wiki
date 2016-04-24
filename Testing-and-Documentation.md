@@ -57,6 +57,13 @@ I.e.)
     * Example 4: 
         * Entering in a job start date that is invalid or impossible.
 
+## 7.) Testing Results
+* Comments from Testers:
+    * When searching for a name, the search bar goes blank after hitting enter. I no longer can read what name I'm on.
+    * Data Visualization was displaying no data (due to registering as a student), but percentages still appeared and looked clustered.
+    * Had trouble with the buttons. Accidentally logged themselves out when not knowing which button was which.
+    * Should say where you work not just what you do at your work
+
 Other Wikis: 
 * [Home](https://github.com/dpdunn10/MizSENG/wiki)
 * [Sprint 1](https://github.com/dpdunn10/PSN/wiki/Sprint-1)
