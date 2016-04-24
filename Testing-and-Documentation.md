@@ -57,7 +57,7 @@ I.e.)
     * Example 4: 
         * Entering in a job start date that is invalid or impossible.
 
-## 7). Testing Results
+## Testing Results:
 * Comments from Testers:
     * When searching for a name, the search bar goes blank after hitting enter. I no longer can read what name I'm on.
     * Data Visualization was displaying no data (due to registering as a student), but percentages still appeared and looked clustered.
