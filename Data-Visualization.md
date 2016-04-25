@@ -8,4 +8,4 @@ Upon registration users are prompted to fill out a form asking several questions
 - **Framework**: [D3.js](http://d3js.org)
 - **Features**: Pie Centroid, Extending Arcs (Mouseover)
 
-![Functional Data Visualization](https://drive.google.com/file/d/0B0Esb0H9ooziNGliRTM1VTlEbUk/view)
+![Functional Data Visualization](https://docs.google.com/uc?id=0B0Esb0H9ooziT1BDUGZFbnpMZlU)
