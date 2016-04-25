@@ -7,3 +7,5 @@ Upon registration users are prompted to fill out a form asking several questions
 - **Visualization Method**: Chart displaying employed and unemployed percentage of alumni
 - **Framework**: [D3.js](http://d3js.org)
 - **Features**: Pie Centroid, Extending Arcs (Mouseover)
+
+![Functional Data Visualization](https://drive.google.com/file/d/0B0Esb0H9ooziNGliRTM1VTlEbUk/view?usp=sharing)
